@@ -1,5 +1,7 @@
 # Shadertoy Exporter
 
+[![Discord](https://img.shields.io/discord/1089846386566111322?label=Discord&logo=discord&logoColor=white&color=5865F2)](https://discord.gg/3bRsXswsfv)
+
 A Godot 4.5 application that exports Shadertoy shaders to high-quality video (MP4/GIF). Browse any shader on Shadertoy.com and export it at custom resolutions, framerates, and durations using frame-perfect capture with bundled ffmpeg.
 
 ## Features
